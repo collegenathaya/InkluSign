@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InkluSign - Platform Belajar Bahasa Isyarat Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap)" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🤟</span>
+                <span>InkluSign</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#materi">Materi</a></li>
+                <li><a href="#kamus">Kamus</a></li>
+                <li><a href="#latihan">Latihan</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+        <div class="hero-content">
+            <h1>Belajar Bahasa Isyarat Indonesia</h1>
+            <p>Platform pembelajaran interaktif untuk memahami dan menguasai BISINDO & SIBI dengan mudah dan menyenangkan</p>
+            <div class="hero-buttons">
+                <a href="#materi" class="btn btn-primary">Mulai Belajar</a>
+                <a href="#tentang" class="btn btn-secondary">Pelajari Lebih Lanjut</a>
+            </div>
+        </div>
+        <div class="hero-illustration">
+            <div class="hand-signs">
+                <span>🤲</span>
+                <span>👋</span>
+                <span>🤟</span>
+                <span>✌️</span>
+                <span>👍</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info-banner">
+        <div class="info-container">
+            <div class="info-item">
+                <span class="info-number">26</span>
+                <span class="info-label">Huruf Alfabet</span>
+            </div>
+            <div class="info-item">
+                <span class="info-number">500+</span>
+                <span class="info-label">Kosakata</span>
+            </div>
+            <div class="info-item">
+                <span class="info-number">10</span>
+                <span class="info-label">Kategori</span>
+            </div>
+            <div class="info-item">
+                <span class="info-number">50+</span>
+                <span class="info-label">Latihan</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Materi Section -->
+    <section id="materi" class="materi">
+        <div class="section-container">
+            <h2 class="section-title">Materi Pembelajaran</h2>
+            <p class="section-subtitle">Pilih kategori yang ingin kamu pelajari</p>
+            
+            <div class="materi-grid">
+                <div class="materi-card" data-category="alfabet">
+                    <div class="card-icon">🔤</div>
+                    <h3>Alfabet & Angka</h3>
+                    <p>Pelajari ejaan jari A-Z dan angka 0-9</p>
+                    <span class="card-badge">Dasar</span>
+                </div>
+                
+                <div class="materi-card" data-category="salam">
+                    <div class="card-icon">👋</div>
+                    <h3>Salam & Sapaan</h3>
+                    <p>Halo, selamat pagi, terima kasih, dll</p>
+                    <span class="card-badge">Dasar</span>
+                </div>
+                
+                <div class="materi-card" data-category="keluarga">
+                    <div class="card-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Keluarga</h3>
+                    <p>Ayah, ibu, kakak, adik, dan lainnya</p>
+                    <span class="card-badge">Dasar</span>
+                </div>
+                
+                <div class="materi-card" data-category="warna">
+                    <div class="card-icon">🎨</div>
+                    <h3>Warna</h3>
+                    <p>Merah, biru, kuning, hijau, dll</p>
+                    <span class="card-badge">Dasar</span>
+                </div>
+                
+                <div class="materi-card" data-category="waktu">
+                    <div class="card-icon">🕐</div>
+                    <h3>Waktu & Hari</h3>
+                    <p>Hari, bulan, jam, dan keterangan waktu</p>
+                    <span class="card-badge">Menengah</span>
+                </div>
+                
+                <div class="materi-card" data-category="tempat">
+                    <div class="card-icon">🏠</div>
+                    <h3>Tempat</h3>
+                    <p>Rumah, sekolah, kantor, rumah sakit</p>
+                    <span class="card-badge">Menengah</span>
+                </div>
+                
+                <div class="materi-card" data-category="aktivitas">
+                    <div class="card-icon">🏃</div>
+                    <h3>Aktivitas</h3>
+                    <p>Makan, minum, tidur, bekerja, dll</p>
+                    <span class="card-badge">Menengah</span>
+                </div>
+                
+                <div class="materi-card" data-category="kalimat">
+                    <div class="card-icon">💬</div>
+                    <h3>Kalimat Sehari-hari</h3>
+                    <p>Percakapan umum dan ekspresi</p>
+                    <span class="card-badge">Lanjutan</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kamus Section -->
+    <section id="kamus" class="kamus">
+        <div class="section-container">
+            <h2 class="section-title">Kamus Isyarat</h2>
+            <p class="section-subtitle">Cari kata dan lihat isyaratnya</p>
+            
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Ketik kata yang ingin dicari...">
+                <button id="searchBtn">🔍 Cari</button>
+            </div>
+            
+            <div class="alphabet-filter">
+                <button class="alpha-btn active" data-letter="all">Semua</button>
+                <button class="alpha-btn" data-letter="A">A</button>
+                <button class="alpha-btn" data-letter="B">B</button>
+                <button class="alpha-btn" data-letter="C">C</button>
+                <button class="alpha-btn" data-letter="D">D</button>
+                <button class="alpha-btn" data-letter="E">E</button>
+                <!-- Tambahkan huruf lainnya -->
+            </div>
+            
+            <div id="kamusResults" class="kamus-results">
+                <!-- Hasil pencarian akan muncul di sini -->
+                <div class="kamus-item">
+                    <div class="kamus-visual">
+                        <img src="images/halo.gif" alt="Isyarat Halo">
+                    </div>
+                    <div class="kamus-info">
+                        <h4>Halo</h4>
+                        <p>Lambaikan tangan ke kanan dan kiri</p>
+                        <span class="kamus-category">Salam</span>
+                    </div>
+                </div>
+                <!-- Tambahkan item lainnya -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Latihan Section -->
+    <section id="latihan" class="latihan">
+        <div class="section-container">
+            <h2 class="section-title">Latihan & Kuis</h2>
+            <p class="section-subtitle">Uji pemahamanmu dengan latihan interaktif</p>
+            
+            <div class="quiz-container">
+                <div class="quiz-card">
+                    <div class="quiz-header">
+                        <span class="quiz-progress">Soal 1 dari 10</span>
+                        <span class="quiz-score">Skor: 0</span>
+                    </div>
+                    
+                    <div class="quiz-question">
+                        <p>Isyarat apa yang ditunjukkan di bawah ini?</p>
+                        <div class="quiz-image">
+                            <img src="images/quiz-terima-kasih.gif" alt="Quiz">
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-options">
+                        <button class="option-btn" data-answer="a">Maaf</button>
+                        <button class="option-btn" data-answer="b">Terima Kasih</button>
+                        <button class="option-btn" data-answer="c">Tolong</button>
+                        <button class="option-btn" data-answer="d">Sama-sama</button>
+                    </div>
+                    
+                    <div class="quiz-feedback" id="quizFeedback"></div>
+                    
+                    <button class="btn btn-primary" id="nextQuestion">Selanjutnya →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Section -->
+    <section id="tentang" class="tentang">
+        <div class="section-container">
+            <h2 class="section-title">Tentang Bahasa Isyarat Indonesia</h2>
+            
+            <div class="tentang-grid">
+                <div class="tentang-card">
+                    <h3>🤟 BISINDO</h3>
+                    <p><strong>Bahasa Isyarat Indonesia</strong> adalah bahasa isyarat alamiah yang berkembang dan digunakan oleh komunitas Tuli di Indonesia. Setiap daerah memiliki variasi isyarat yang unik sesuai budaya lokal.</p>
+                </div>
+                
+                <div class="tentang-card">
+                    <h3>📚 SIBI</h3>
+                    <p><strong>Sistem Isyarat Bahasa Indonesia</strong> adalah sistem isyarat yang dibakukan oleh pemerintah untuk keperluan pendidikan formal di Sekolah Luar Biasa (SLB), mengikuti struktur bahasa Indonesia.</p>
+                </div>
+                
+                <div class="tentang-card">
+                    <h3>🎯 Mengapa Belajar?</h3>
+                    <ul>
+                        <li>Komunikasi inklusif dengan teman Tuli</li>
+                        <li>Memperkaya ekspresi dan bahasa tubuh</li>
+                        <li>Melatih keseimbangan otak kiri-kanan</li>
+                        <li>Memperluas jaringan sosial</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="resource-links">
+                <h3>Sumber Belajar Tambahan</h3>
+                <ul>
+                    <li><a href="[pmpk.kemdikbud.go.id](https://pmpk.kemdikbud.go.id/sibi/)" target="_blank">Kamus SIBI Kemendikbud</a></li>
+                    <li><a href="[pusbisindo.org](https://www.pusbisindo.org/)" target="_blank">Pusbisindo - Pusat Bahasa Isyarat Indonesia</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-icon">🤟</span>
+                <span>InkluSign</span>
+                <p>Platform belajar bahasa isyarat untuk Indonesia yang lebih inklusif</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <a href="#beranda">Beranda</a>
+                <a href="#materi">Materi</a>
+                <a href="#kamus">Kamus</a>
+                <a href="#latihan">Latihan</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Hubungi Kami</h4>
+                <p>📧 info@InkluSign.id</p>
+                <p>📱 @InkluSign</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 InkluSign. Dibuat dengan ❤️ untuk Indonesia Inklusif</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
