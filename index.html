@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>InkluSign - Platform Belajar Bahasa Isyarat Indonesia</title>
-    <link rel="stylesheet" href="style.css">
+    <!-- Perbaikan Path CSS -->
     <link rel="stylesheet" href="InkluSign Project LIDM/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navbar -->
@@ -146,7 +147,7 @@
             <p class="section-subtitle">Cari kata dan lihat isyaratnya</p>
             
             <div class="search-box">
-               <img src="img/InkluSign Project LIDM/images/halo.gif" alt="Isyarat Halo">
+                <input type="text" id="searchInput" placeholder="Ketik kata yang ingin dicari...">
                 <button id="searchBtn">🔍 Cari</button>
             </div>
             
@@ -157,14 +158,13 @@
                 <button class="alpha-btn" data-letter="C">C</button>
                 <button class="alpha-btn" data-letter="D">D</button>
                 <button class="alpha-btn" data-letter="E">E</button>
-                <!-- Tambahkan huruf lainnya -->
             </div>
             
             <div id="kamusResults" class="kamus-results">
-                <!-- Hasil pencarian akan muncul di sini -->
                 <div class="kamus-item">
                     <div class="kamus-visual">
-                        <img src="images/halo.gif" alt="Isyarat Halo">
+                        <!-- Perbaikan Path Gambar -->
+                        <img src="InkluSign Project LIDM/images/halo.gif" alt="Isyarat Halo">
                     </div>
                     <div class="kamus-info">
                         <h4>Halo</h4>
@@ -172,7 +172,6 @@
                         <span class="kamus-category">Salam</span>
                     </div>
                 </div>
-                <!-- Tambahkan item lainnya -->
             </div>
         </div>
     </section>
@@ -193,7 +192,8 @@
                     <div class="quiz-question">
                         <p>Isyarat apa yang ditunjukkan di bawah ini?</p>
                         <div class="quiz-image">
-                            <img src="images/quiz-terima-kasih.gif" alt="Quiz">
+                            <!-- Perbaikan Path Gambar Quiz -->
+                            <img src="InkluSign Project LIDM/images/quiz-terima-kasih.gif" alt="Quiz">
                         </div>
                     </div>
                     
@@ -220,31 +220,13 @@
             <div class="tentang-grid">
                 <div class="tentang-card">
                     <h3>🤟 BISINDO</h3>
-                    <p><strong>Bahasa Isyarat Indonesia</strong> adalah bahasa isyarat alamiah yang berkembang dan digunakan oleh komunitas Tuli di Indonesia. Setiap daerah memiliki variasi isyarat yang unik sesuai budaya lokal.</p>
+                    <p><strong>Bahasa Isyarat Indonesia</strong> adalah bahasa isyarat alamiah yang berkembang dan digunakan oleh komunitas Tuli di Indonesia.</p>
                 </div>
                 
                 <div class="tentang-card">
                     <h3>📚 SIBI</h3>
-                    <p><strong>Sistem Isyarat Bahasa Indonesia</strong> adalah sistem isyarat yang dibakukan oleh pemerintah untuk keperluan pendidikan formal di Sekolah Luar Biasa (SLB), mengikuti struktur bahasa Indonesia.</p>
+                    <p><strong>Sistem Isyarat Bahasa Indonesia</strong> adalah sistem isyarat yang dibakukan oleh pemerintah untuk keperluan pendidikan formal.</p>
                 </div>
-                
-                <div class="tentang-card">
-                    <h3>🎯 Mengapa Belajar?</h3>
-                    <ul>
-                        <li>Komunikasi inklusif dengan teman Tuli</li>
-                        <li>Memperkaya ekspresi dan bahasa tubuh</li>
-                        <li>Melatih keseimbangan otak kiri-kanan</li>
-                        <li>Memperluas jaringan sosial</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="resource-links">
-                <h3>Sumber Belajar Tambahan</h3>
-                <script src="InkluSign Project LIDM/script.js"></script>
-                    <li><a href="[pmpk.kemdikbud.go.id](https://pmpk.kemdikbud.go.id/sibi/)" target="_blank">Kamus SIBI Kemendikbud</a></li>
-                    <li><a href="[pusbisindo.org](https://www.pusbisindo.org/)" target="_blank">Pusbisindo - Pusat Bahasa Isyarat Indonesia</a></li>
-                </ul>
             </div>
         </div>
     </section>
@@ -275,7 +257,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- Perbaikan Path JS -->
+    <script src="InkluSign Project LIDM/script.js"></script>
 </body>
 </html>
-
